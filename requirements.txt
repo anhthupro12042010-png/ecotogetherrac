@@ -1,0 +1,10 @@
+streamlit
+numpy
+pillow
+opencv-python-headless
+tensorflow-cpu
+
+
+
+
+
